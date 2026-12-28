@@ -1,0 +1,35 @@
+{
+  "repo": {
+    "owner": "andriawangultom11",
+    "name": "keos",
+    "branch": "main",
+    "pagesUrl": "https://andriawangultom11.github.io/keos/",
+    "rawUrl": "https://raw.githubusercontent.com/andriawangultom11/keos/main/",
+    "githubUrl": "https://github.com/andriawangultom11/keos"
+  },
+  "generatedAt": "2026-12-28T04:31:26Z",
+  "sortOrder": "asc",
+  "count": 1,
+  "clips": [
+    {
+      "id": "0001",
+      "folder": "0001",
+      "title": "0001",
+      "description": "",
+      "tags": [],
+      "repo": "andriawangultom11/keos-data-1",
+      "branch": "main",
+      "src": "0001/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/andriawangultom11/keos-data-1/main/0001/index.m3u8",
+      "thumbnail": "0001/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/andriawangultom11/keos-data-1/main/0001/thumb.jpg",
+      "duration": 30.04,
+      "durationLabel": "00:30",
+      "segments": 10,
+      "fileCount": 13,
+      "sizeMB": 40.41,
+      "createdAt": "2026-01-01T00:00:01Z",
+      "subtitles": []
+    }
+  ]
+}
